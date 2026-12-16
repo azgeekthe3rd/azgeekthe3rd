@@ -2,7 +2,7 @@
 
 Saudi student based in Leeds and London. 🇸🇦🏴󠁧󠁢󠁥󠁮󠁧󠁿
 
-I learn by making things, and I make a lot of things.
+I learn by making things.
 
 Python · Java · C · Bash · Git
 
