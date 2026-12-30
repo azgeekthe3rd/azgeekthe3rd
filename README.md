@@ -2,9 +2,9 @@
 
 Saudi student based in Leeds and London. 🇸🇦🏴󠁧󠁢󠁥󠁮󠁧󠁿
 
-I learn by making things.
-
 Deeply in love with Emacs and Arch Linux.
+
+I learn by making things.
 
 Python · Java · C · Bash · Git · R
 
